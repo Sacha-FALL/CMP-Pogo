@@ -9,7 +9,7 @@ CMP Pogo is a 3D-printable fixture designed to help align and hold pogo-pin cont
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d5d4cffa-dc40-4912-9551-40930ed3ccd3" width="32%" alt="CMP Pogo - Unwired">
+  <img src="https://github.com/user-attachments/assets/2501b646-2d18-4548-8ea3-db08c01f84d1" width="32%" alt="CMP Pogo - Unwired">
   <img src="https://github.com/user-attachments/assets/7d793c7b-9538-49bf-9fa9-58f8905e9ada" width="32%" alt="CMP Pogo - Wired">
   <img src="https://github.com/user-attachments/assets/1a554700-2756-43ab-afba-409479d45383" width="32%" alt="CMP Pogo - Installed">
 </p>
