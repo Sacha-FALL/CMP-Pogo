@@ -42,6 +42,61 @@ https://github.com/user-attachments/assets/596097d4-08ef-419e-b580-466dd6174e11
   </a>
 </p>
 
+<details>
+<summary><strong>📍 Contact Points & Alignment Guide</strong></summary>
+
+<br>
+
+### Contact Points
+
+The image below shows the exact contact points used by CMP Pogo on the NVIDIA CMP 170HX.<br>
+*The color coding matches the jumper wires used in the assembly video.*
+<img width="3208" height="1812" alt="CMP-170HX-Contact-Points" src="https://github.com/user-attachments/assets/5eb7abe9-4bdb-4cab-9f44-d77dbe1ed6e6" />
+<br><br>
+
+### Pogo Pin Alignment
+
+The jig allows for a small amount of movement before the mounting screws are fully tightened. This makes it easier to fine-tune the position of the pogo pins and align them with their respective contact pads, as demonstrated below.
+<p align="left">
+  <img width="60%" alt="CMP-Pogo-Contact-Alignment" src="https://github.com/user-attachments/assets/e3944fbd-d2f1-425a-85ac-7ada13f0257d" />
+</p>
+
+<br><br>
+
+### Close-up Views
+
+The following close-up views show how the pogo pins should sit once properly aligned.
+**PEX_RST_BUF\*, I2C_SDA & I2C_SCL**
+
+Top and rear views of the three upper contact points.
+<p align="left">
+  <img width="48%" alt="CMP-Pogo-Contacts-Top-View" src="https://github.com/user-attachments/assets/c90d48ab-7cb4-4299-9aac-0707619506da" />
+  <img width="48%" alt="CMP-Pogo-Contacts-Rear-View" src="https://github.com/user-attachments/assets/35876ad9-3203-489c-aacb-42665384402a" />
+</p>
+<br><br>
+
+**NVVDD (Optional)**
+
+Only required if you want to monitor NVVDD.
+
+*(The tip may appear rounded in the photo due to the viewing angle.)*
+<p align="left">
+  <img width="48%" alt="CMP-Pogo-Contact-NVVDD" src="https://github.com/user-attachments/assets/94373b65-628b-422a-b05a-95480985675b" />
+</p>
+<br><br>
+
+**GND**
+
+GND is the easiest contact to align, as the pogo pin makes contact directly with the metal heatsink retention bracket. No precise positioning is required here.
+<p align="left">
+  <img width="48%" alt="CMP-Pogo-Contact-GND" src="https://github.com/user-attachments/assets/f481ffe8-7bbf-41b3-bfaf-3c1f87f850cc" />
+</p>
+
+</details>
+
+
+
+
 <br>
 
 ## 💾 Download STL Files
