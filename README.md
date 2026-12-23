@@ -14,7 +14,7 @@ The jig keeps the spring-loaded pogo pins aligned with the contact points on the
 
 <p align="center">
   <a href="https://github.com/Sacha-FALL/CMP-Pogo/releases/latest/download/Zipped-3D-Parts.zip"><img src="https://img.shields.io/badge/Download_STL-238636?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzdjEybS01LTUgNSA1IDUtNU00IDE2djRoMTZ2LTQiLz48L3N2Zz4%3D" alt="Download STL files"></a>
-  <a href="https://www.paypal.com/ncp/payment/VH5EUH9KT26WW"><img src="https://img.shields.io/badge/Buy_the_Kit-003087?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDNoM2wzIDEzaDEybDItMTBINiIvPjxjaXJjbGUgY3g9IjkiIGN5PSIyMSIgcj0iMSIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMjEiIHI9IjEiLz48L3N2Zz4%3D" alt="Buy the CMP Pogo kit"></a>
+  <a href="https://cmppogo.com/"><img src="https://img.shields.io/badge/Buy_the_Kit-003087?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDNoM2wzIDEzaDEybDItMTBINiIvPjxjaXJjbGUgY3g9IjkiIGN5PSIyMSIgcj0iMSIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMjEiIHI9IjEiLz48L3N2Zz4%3D" alt="Buy the CMP Pogo kit"></a>
 </p>
 
 <p align="center">
@@ -124,7 +124,7 @@ The original CMP Pogo designs (`Base.stl` and `Wase.stl`) are provided for **non
 
 If you don't have access to a 3D printer or would prefer to receive the printed parts and accessories together, a physical CMP Pogo kit is also available.
 
-[![Buy the CMP Pogo Kit on PayPal](https://img.shields.io/badge/PayPal-Buy_the_Kit-003087?style=for-the-badge&logo=paypal&logoColor=white&labelColor=005EA6)](https://www.paypal.com/ncp/payment/VH5EUH9KT26WW)
+[![Buy the CMP Pogo Kit](https://img.shields.io/badge/Official_Website-Buy_the_Kit-003087?style=for-the-badge&labelColor=21262D&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0yIDNoM2wzIDEzaDEybDItMTBINiIvPjxjaXJjbGUgY3g9IjkiIGN5PSIyMSIgcj0iMSIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMjEiIHI9IjEiLz48L3N2Zz4%3D)](https://cmppogo.com/)
 
 ### What's Included
 | Quantity | Component |
